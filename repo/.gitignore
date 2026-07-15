@@ -1,0 +1,28 @@
+# Vivado build products
+build/
+output/
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.bit
+*.rpt
+
+# LTspice generated data
+*.raw
+*.op.raw
+
+# Editor, Office, and Python temporary files
+*~
+.~lock.*
+~$*
+__pycache__/
+*.py[cod]
